@@ -1,4 +1,5 @@
 # Audio
+/dev/audio_data_debug                                u:object_r:audio_utils_device:s0
 /dev/audio_utils                                     u:object_r:audio_utils_device:s0
 /dev/dolby_fw                                        u:object_r:dolby_fw_device:s0
 /dev/hidraw[0-9]*                                    u:object_r:hidraw_audio_device:s0
