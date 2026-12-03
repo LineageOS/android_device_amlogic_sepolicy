@@ -5,4 +5,6 @@ init_daemon_domain(subtitleserver)
 hwbinder_use(subtitleserver)
 vndbinder_use(subtitleserver)
 
+add_hwservice(subtitleserver, subtitleserver_hwservice)
+
 get_prop(subtitleserver, hwservicemanager_prop)
