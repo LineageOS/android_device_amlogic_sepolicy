@@ -5,6 +5,7 @@ vendor.gralloc.debug.     u:object_r:vendor_arm_gralloc_prop:s0
 
 persist.vendor.bluetooth.    u:object_r:vendor_bluetooth_prop:s0
 ro.vendor.autoconnectbt.     u:object_r:vendor_bluetooth_prop:s0
+vendor.realtek.bluetooth.    u:object_r:vendor_bluetooth_prop:s0
 vendor.wc_transport.         u:object_r:vendor_bluetooth_prop:s0
 
 ro.vendor.media.support_earc          u:object_r:vendor_hdmi_prop:s0
