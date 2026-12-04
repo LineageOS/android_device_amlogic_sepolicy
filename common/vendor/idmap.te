@@ -1,0 +1,1 @@
+allow idmap oemfs:dir search;
