@@ -7,4 +7,6 @@ vndbinder_use(subtitleserver)
 
 add_hwservice(subtitleserver, subtitleserver_hwservice)
 
+binder_call(subtitleserver, system_app)
+
 get_prop(subtitleserver, hwservicemanager_prop)
