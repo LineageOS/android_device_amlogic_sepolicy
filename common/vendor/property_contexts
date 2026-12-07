@@ -47,12 +47,15 @@ persist.vendor.libbt_vendor             u:object_r:vendor_platform_prop:s0
 persist.vendor.sc.log.level             u:object_r:vendor_platform_prop:s0
 persist.vendor.sys.aipq.info            u:object_r:vendor_platform_prop:s0
 persist.vendor.sys.daylight.saving      u:object_r:vendor_platform_prop:s0
+persist.vendor.sys.ddr_type             u:object_r:vendor_platform_prop:s0
 persist.vendor.sys.dts.edid             u:object_r:vendor_platform_prop:s0
 persist.vendor.sys.dtsdrcscale          u:object_r:vendor_platform_prop:s0
 persist.vendor.sys.in.daylight.saving   u:object_r:vendor_platform_prop:s0
 persist.vendor.vadwake                  u:object_r:vendor_platform_prop:s0
 ro.vendor.cvbs_extern                   u:object_r:vendor_platform_prop:s0
+ro.vendor.fbxserial                     u:object_r:vendor_platform_prop:s0
 ro.vendor.platform.                     u:object_r:vendor_platform_prop:s0
+ro.vendor.serial                        u:object_r:vendor_platform_prop:s0
 vendor.display.debug                    u:object_r:vendor_platform_prop:s0
 vendor.sys.bandwidth.                   u:object_r:vendor_platform_prop:s0
 vendor.sys.display.boot_complete        u:object_r:vendor_platform_prop:s0
