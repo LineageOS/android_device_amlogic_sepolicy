@@ -90,10 +90,10 @@
 /sys/class/amdolby_vision(/.*)?                               u:object_r:sysfs_graphics_device:s0
 /sys/class/amstream/vcodec_profile                            u:object_r:sysfs_graphics_device:s0
 /sys/class/display/mode                                       u:object_r:sysfs_graphics_device:s0
-/sys/devices/platform/(meson-)fb/graphics/fb[0-9]/blank       u:object_r:sysfs_graphics_device:s0
-/sys/devices/platform/(meson-)fb/graphics/fb[0-9]/free_.*     u:object_r:sysfs_graphics_device:s0
-/sys/devices/platform/(meson-)fb/graphics/fb[0-9]/osd_.*      u:object_r:sysfs_graphics_device:s0
-/sys/devices/platform/(meson-)fb/graphics/fb[0-9]/window_axis u:object_r:sysfs_graphics_device:s0
+/sys/devices/platform/(meson-)?fb/graphics/fb[0-9]/blank       u:object_r:sysfs_graphics_device:s0
+/sys/devices/platform/(meson-)?fb/graphics/fb[0-9]/free_.*     u:object_r:sysfs_graphics_device:s0
+/sys/devices/platform/(meson-)?fb/graphics/fb[0-9]/osd_.*      u:object_r:sysfs_graphics_device:s0
+/sys/devices/platform/(meson-)?fb/graphics/fb[0-9]/window_axis u:object_r:sysfs_graphics_device:s0
 /sys/module/di/parameters(/.*)?                               u:object_r:sysfs_graphics_device:s0
 /sys/module/fb/parameters/osd_logo_index                      u:object_r:sysfs_graphics_device:s0
 
