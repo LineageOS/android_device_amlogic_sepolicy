@@ -79,6 +79,10 @@ genfscon sysfs /devices/platform/ffe09080.usb3phy/usb_role/amlogic-usb-role-swit
 genfscon sysfs /devices/platform/soc/fe03a080.usb3phy/usb_role/amlogic-usb-role-switch/role    u:object_r:sysfs_usb:s0
 
 genfscon sysfs /devices/platform/adc_keypad/wakeup                                 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/c810023c.aocec/wakeup                             u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/c81000a8.rtc/rtc/rtc0/alarmtimer.1.auto/wakeup    u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/c81000a8.rtc/wakeup                               u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/c8100580.ir/wakeup                                u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff8000a8.rtc/rtc/rtc0/alarmtimer.1.auto/wakeup    u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff8000a8.rtc/wakeup                               u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ffe03000.sdio/mmc_host/mmc2/mmc2:0001/mmc2:0001:2/wakeup   u:object_r:sysfs_wakeup:s0
