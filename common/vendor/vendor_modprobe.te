@@ -1,3 +1,6 @@
 r_dir_file(vendor_modprobe, system_dlkm_file)
 
 allow vendor_modprobe system_dlkm_file:system module_load;
+
+# GKI modules live in /system/lib/modules without a system_dlkm partition
+allow vendor_modprobe system_lib_file:system module_load;
