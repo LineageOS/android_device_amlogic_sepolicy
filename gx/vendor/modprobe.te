@@ -1,0 +1,2 @@
+# Without a system_dlkm partition, the GKI modules live in /system/lib/modules
+allow modprobe system_lib_file:system module_load;
