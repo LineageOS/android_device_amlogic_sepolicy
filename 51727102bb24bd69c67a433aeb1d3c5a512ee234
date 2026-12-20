@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6a6639cf_ed603f45",
+        "filename": "common/vendor/file_contexts",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-20T18:37:50Z",
+      "side": 1,
+      "message": "I was thinking to just replace this.",
+      "range": {
+        "startLine": 131,
+        "startChar": 0,
+        "endLine": 131,
+        "endChar": 108
+      },
+      "revId": "51727102bb24bd69c67a433aeb1d3c5a512ee234",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
