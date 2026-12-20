@@ -130,6 +130,7 @@
 # Gatekeeper
 /vendor/bin/hw/android\.hardware\.gatekeeper@1\.0-service.software u:object_r:hal_gatekeeper_default_exec:s0
 /vendor/bin/hw/android\.hardware\.gatekeeper-service\.amlogic      u:object_r:hal_gatekeeper_default_exec:s0
+/vendor/bin/hw/android\.hardware\.gatekeeper-service\.nonsecure    u:object_r:hal_gatekeeper_default_exec:s0
 
 # Graphics
 /dev/di0                  u:object_r:di0_device:s0
