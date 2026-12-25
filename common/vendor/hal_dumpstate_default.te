@@ -1,0 +1,21 @@
+# Board dump of Amlogic debug nodes
+allow hal_dumpstate_default {
+    proc_pagetrace
+    sysfs
+    sysfs_aml_media
+    sysfs_amhdmitx
+    sysfs_early_suspend
+    sysfs_graphics_device
+    sysfs_mali
+    sysfs_media
+    sysfs_video
+}:file r_file_perms;
+
+allow hal_dumpstate_default {
+    sysfs_aml_media
+    sysfs_amhdmitx
+    sysfs_early_suspend
+    sysfs_graphics_device
+    sysfs_media
+    sysfs_video
+}:dir search;
