@@ -307,6 +307,7 @@
 /sys/devices/virtual/thermal(/.*)? u:object_r:sysfs_thermal:s0
 
 /vendor/bin/hw/android\.hardware\.thermal(@2\.[0-9])?-service\.droidlogic u:object_r:hal_thermal_default_exec:s0
+/vendor/bin/hw/android\.hardware\.thermal-service\.amlogic                u:object_r:hal_thermal_default_exec:s0
 
 # TV
 /vendor/bin/hw/android\.hardware\.tv\.hdmi\.cec-service\.droidlogic        u:object_r:hal_tv_hdmi_cec_default_exec:s0
