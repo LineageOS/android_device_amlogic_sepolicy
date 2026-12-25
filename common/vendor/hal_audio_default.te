@@ -19,6 +19,7 @@ allow hal_audio_default sysfs_astream:file r_file_perms;
 allow hal_audio_default sysfs_stb:dir search;
 allow hal_audio_default sysfs_stb:file r_file_perms;
 allow hal_audio_default sysfs_avsync:file rw_file_perms;
+allow hal_audio_default sysfs_audio:file r_file_perms;
 allow hal_audio_default sysfs_audio_cap:file r_file_perms;
 allow hal_audio_default sysfs_aud_output_chs:file rw_file_perms;
 allow hal_audio_default sysfs_digital_codec:file rw_file_perms;
@@ -36,6 +37,9 @@ allow hal_audio_default self:netlink_kobject_uevent_socket create_socket_perms_n
 # to search /data/misc/audioserver/, but it doesn't exist, so this denial doesn't matter:
 # avc: denied { search } for name="audioserver" dev="mmcblk0p18" ino=169712 scontext=u:r:hal_audio_default:s0 tcontext=u:object_r:audioserver_data_file:s0 tclass=dir permissive=0
 dontaudit hal_audio_default audioserver_data_file:dir search;
+
+# MS12 reads media.libplayer.dtsopt0, a legacy Amlogic player option that is never set
+dontaudit hal_audio_default default_prop:file r_file_perms;
 
 allow hal_audio_default self:capability { ipc_lock };
 
