@@ -321,7 +321,9 @@
 /sys/devices/platform/ff400000.dwc2_a(/.*)?        u:object_r:sysfs_usb:s0
 /sys/devices/platform/c8838000.ddr_bandwidth/extcon/bandwidth/cable.0/name u:object_r:sysfs_usb:s0
 /vendor/bin/hw/android\.hardware\.usb(@1\.[0-9])?-service\.droidlogic         u:object_r:hal_usb_default_exec:s0
+/vendor/bin/hw/android\.hardware\.usb-service\.amlogic                        u:object_r:hal_usb_default_exec:s0
 /vendor/bin/hw/android\.hardware\.usb\.gadget(@1\.[1-2])?-service\.droidlogic u:object_r:hal_usb_gadget_default_exec:s0
+/vendor/bin/hw/android\.hardware\.usb\.gadget-service\.amlogic                u:object_r:hal_usb_gadget_default_exec:s0
 
 # Video
 /dev/amvideo         u:object_r:video_device:s0
