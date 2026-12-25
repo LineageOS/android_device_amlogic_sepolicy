@@ -240,6 +240,7 @@
 
 # OEM Lock
 /vendor/bin/hw/android\.hardware\.oemlock@1\.0-service\.droidlogic       u:object_r:hal_oemlock_default_exec:s0
+/vendor/bin/hw/android\.hardware\.oemlock-service\.amlogic               u:object_r:hal_oemlock_default_exec:s0
 
 # Param
 /odm_ext(/.*)?               u:object_r:param_tv_file:s0
