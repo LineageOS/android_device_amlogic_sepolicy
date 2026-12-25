@@ -234,6 +234,7 @@
 /sys/module/amvdec_(.*)/parameters(/.*)?             u:object_r:sysfs_amvdec:s0
 
 # Memtrack
+/vendor/bin/hw/android\.hardware\.memtrack-service\.amlogic              u:object_r:hal_memtrack_default_exec:s0
 /vendor/bin/hw/android\.hardware\.memtrack-service\.droidlogic           u:object_r:hal_memtrack_default_exec:s0
 
 # OEM Lock
