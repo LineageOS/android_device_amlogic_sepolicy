@@ -16,6 +16,9 @@ allow hal_dumpstate_default {
     sysfs_amhdmitx
     sysfs_early_suspend
     sysfs_graphics_device
+    sysfs_mali
     sysfs_media
     sysfs_video
 }:dir search;
+
+allow hal_dumpstate_default sysfs_mali:lnk_file read;
