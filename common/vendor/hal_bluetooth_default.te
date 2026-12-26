@@ -6,6 +6,8 @@ allow hal_bluetooth_default sysfs_bluetooth_writable:file rw_file_perms;
 # /data/vendor/fw_log.txt
 allow hal_bluetooth_default vendor_data_file:dir rw_dir_perms;
 allow hal_bluetooth_default vendor_data_file:file create_file_perms;
+allow hal_bluetooth_default vendor_bt_fw_log_data_file:file create_file_perms;
+type_transition hal_bluetooth_default vendor_data_file:file vendor_bt_fw_log_data_file "fw_log.txt";
 
 set_prop(hal_bluetooth_default, vendor_bluetooth_prop)
 
