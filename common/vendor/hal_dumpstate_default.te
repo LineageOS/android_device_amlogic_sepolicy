@@ -22,3 +22,5 @@ allow hal_dumpstate_default {
 }:dir search;
 
 allow hal_dumpstate_default sysfs_mali:lnk_file read;
+
+allow hal_dumpstate_default vendor_bt_fw_log_data_file:file r_file_perms;
