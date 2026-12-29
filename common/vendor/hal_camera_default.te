@@ -1,3 +1,5 @@
+allow hal_camera_default ge2d_device:chr_file rw_file_perms;
+
 allow hal_camera_default self:netlink_kobject_uevent_socket create_socket_perms_no_ioctl;
 
 get_prop(hal_camera_default, vendor_media_prop)

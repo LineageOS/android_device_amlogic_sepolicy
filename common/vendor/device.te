@@ -14,6 +14,7 @@ type drm_device, dev_type;
 type dtb_block_device, dev_type;
 type env_block_device, dev_type;
 type factory_block_device, dev_type;
+type ge2d_device, dev_type;
 type hdcprx_device, dev_type;
 type hdcptx_device, dev_type;
 type hidraw_audio_device, dev_type;
