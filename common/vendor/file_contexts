@@ -60,6 +60,7 @@
 /sys/devices/platform/aml_bt/rfkill/rfkill0(/.*)?                          u:object_r:sysfs_bluetooth_writable:s0
 /sys/devices/platform/bt-dev/rfkill/rfkill0(/.*)?                          u:object_r:sysfs_bluetooth_writable:s0
 
+/vendor/bin/hw/android\.hardware\.bluetooth@1\.[0-9]-service\.amlogic      u:object_r:hal_bluetooth_default_exec:s0
 /vendor/bin/hw/android\.hardware\.bluetooth@1\.[0-9]-service-droidlogic    u:object_r:hal_bluetooth_default_exec:s0
 
 /vendor/etc/remote.txt                                                     u:object_r:same_process_hal_file:s0
